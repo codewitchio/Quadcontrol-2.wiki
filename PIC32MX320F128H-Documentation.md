@@ -8,3 +8,6 @@
 * [Interrupts](http://ww1.microchip.com/downloads/en/DeviceDoc/60001108H.pdf)
 * [Output Compare](http://ww1.microchip.com/downloads/en/DeviceDoc/61111E.pdf)
 * [Timers](http://ww1.microchip.com/downloads/en/DeviceDoc/61105F.pdf)
+
+### Other
+[Product Page](http://www.microchip.com/wwwproducts/en/PIC32MX320F128H)
