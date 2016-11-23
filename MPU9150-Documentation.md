@@ -1,0 +1,2 @@
+* [Product Specification](https://www.invensense.com/wp-content/uploads/2015/02/MPU-9150-Datasheet.pdf)
+* [Register Map and Descriptions](https://store.invensense.com/Datasheets/invensense/RM-MPU-9150A-00-v3.0.pdf)
