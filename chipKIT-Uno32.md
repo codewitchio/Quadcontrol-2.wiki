@@ -1,0 +1,2 @@
+* [chipKIT Uno32 Board Reference Manual](https://reference.digilentinc.com/_media/chipkit_uno32:chipkit_uno32_rm.pdf)
+* [chipKIT Uno32 Reference Design](https://reference.digilentinc.com/_media/chipkit_uno32:chipkit_uno32_sch.pdf)
