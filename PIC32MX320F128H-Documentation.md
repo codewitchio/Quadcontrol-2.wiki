@@ -7,6 +7,7 @@
 * [Memory Organization](http://ww1.microchip.com/downloads/en/DeviceDoc/60001115H.pdf)
 * [Interrupts](http://ww1.microchip.com/downloads/en/DeviceDoc/60001108H.pdf)
 * [Output Compare](http://ww1.microchip.com/downloads/en/DeviceDoc/61111E.pdf)
+* [10-bit Analog-to-Digital Converter](http://ww1.microchip.com/downloads/en/DeviceDoc/61104E.pdf)
 * [Timers](http://ww1.microchip.com/downloads/en/DeviceDoc/61105F.pdf)
 
 ### Other
